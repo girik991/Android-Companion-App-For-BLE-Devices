@@ -59,7 +59,7 @@ void loop()
      and data will be placed in the data string.
      sendBLE will return false if a command is currently in progress.  */
   boolean requestSuccess = sendBLE(
-                             "/notifications", //command
+                             "/currentSong", //command
                              &data,            //pointer to string
                              true              //whether the request is blocking or not.
                            );
@@ -73,5 +73,5 @@ void loop()
   {
     Serial.println(data);
   }
-  delay(5000);
+  delay(1000);
 }
